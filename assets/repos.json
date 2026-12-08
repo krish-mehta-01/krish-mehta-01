@@ -186,7 +186,7 @@
    "url": "https://www.krishmehta.xyz/#work",
    "stargazerCount": 0,
    "forkCount": 0,
-   "pushedAt": "2026-12-06T11:41:32Z",
+   "pushedAt": "2026-12-07T12:04:56Z",
    "owner": {
     "login": "krish-mehta-01"
    },
@@ -282,7 +282,7 @@
    "url": "https://github.com/krish-mehta-01/LeetCode",
    "stargazerCount": 0,
    "forkCount": 0,
-   "pushedAt": "2026-12-05T15:55:34Z",
+   "pushedAt": "2026-12-07T14:43:24Z",
    "owner": {
     "login": "krish-mehta-01"
    },
@@ -292,7 +292,7 @@
    "languages": {
     "edges": [
      {
-      "size": 7686,
+      "size": 8019,
       "node": {
        "name": "Java"
       }
@@ -593,7 +593,7 @@
   }
  ],
  "calendar": {
-  "total": 1015,
+  "total": 1048,
   "days": [
    {
     "contributionCount": 0,
@@ -1844,7 +1844,7 @@
     "date": "2026-10-14"
    },
    {
-    "contributionCount": 0,
+    "contributionCount": 1,
     "date": "2026-10-15"
    },
    {
@@ -1880,7 +1880,7 @@
     "date": "2026-10-23"
    },
    {
-    "contributionCount": 0,
+    "contributionCount": 13,
     "date": "2026-10-24"
    },
    {
@@ -2056,8 +2056,12 @@
     "date": "2026-12-06"
    },
    {
-    "contributionCount": 0,
+    "contributionCount": 19,
     "date": "2026-12-07"
+   },
+   {
+    "contributionCount": 0,
+    "date": "2026-12-08"
    }
   ]
  },
