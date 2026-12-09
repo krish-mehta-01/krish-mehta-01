@@ -19,19 +19,19 @@
  ],
  "matchedUser": {
   "profile": {
-   "ranking": 2693952
+   "ranking": 2663467
   },
   "submitStats": {
    "acSubmissionNum": [
     {
      "difficulty": "All",
-     "count": 54,
-     "submissions": 175
+     "count": 55,
+     "submissions": 176
     },
     {
      "difficulty": "Easy",
-     "count": 29,
-     "submissions": 97
+     "count": 30,
+     "submissions": 98
     },
     {
      "difficulty": "Medium",
@@ -47,13 +47,13 @@
    "totalSubmissionNum": [
     {
      "difficulty": "All",
-     "count": 56,
-     "submissions": 213
+     "count": 57,
+     "submissions": 214
     },
     {
      "difficulty": "Easy",
-     "count": 30,
-     "submissions": 121
+     "count": 31,
+     "submissions": 122
     },
     {
      "difficulty": "Medium",
@@ -70,16 +70,16 @@
  },
  "recentAcSubmissionList": [
   {
+   "title": "Find the Index of the First Occurrence in a String",
+   "timestamp": "1796744256"
+  },
+  {
    "title": "Contains Duplicate",
    "timestamp": "1796654594"
   },
   {
    "title": "Running Sum of 1d Array",
    "timestamp": "1796654178"
-  },
-  {
-   "title": "Return Length of Arguments Passed",
-   "timestamp": "1796486127"
   }
  ]
 }
