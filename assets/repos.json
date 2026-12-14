@@ -282,7 +282,7 @@
    "url": "https://github.com/krish-mehta-01/LeetCode",
    "stargazerCount": 0,
    "forkCount": 0,
-   "pushedAt": "2026-12-09T11:49:36Z",
+   "pushedAt": "2026-12-14T05:31:28Z",
    "owner": {
     "login": "krish-mehta-01"
    },
@@ -292,7 +292,7 @@
    "languages": {
     "edges": [
      {
-      "size": 8679,
+      "size": 9118,
       "node": {
        "name": "Java"
       }
@@ -593,7 +593,7 @@
   }
  ],
  "calendar": {
-  "total": 1056,
+  "total": 1062,
   "days": [
    {
     "contributionCount": 0,
@@ -2054,6 +2054,10 @@
    {
     "contributionCount": 0,
     "date": "2026-12-13"
+   },
+   {
+    "contributionCount": 6,
+    "date": "2026-12-14"
    }
   ]
  },
