@@ -339,6 +339,7 @@ def project(t, p, dark):
 # ── repository cards (live data) ────────────────────────────────────────────
 # Ordered dynamically top-to-bottom by Krish's commit count (then latest push).
 AUTHOR_EMAILS = {"krish.mehta.0105@gmail.com", "krishmehtad2@gmail.com"}
+MID_LAST = {"LeetCode", "krishmehta.xyz"}   # kept in mid-last instead of competing with project cards
 HIDDEN = {"Farm-Connect-", "Sleep-Wellness-App", "Rmk-innovate"}   # teammate copies / older versions
 # Private repos to show anyway: (repo, link visitors get, description[, display name]).
 # repo is "name" for my own repos or "owner/name" for a team repo hosted by someone else.
@@ -491,7 +492,11 @@ def fetch_repos():
         }
         for fut, r in futures.items():
             r["myCommits"] = fut.result()
-    repos.sort(key=lambda r: (r.get("myCommits", 0), r.get("pushedAt", "")), reverse=True)
+    def sort_key(r):
+        commits = r.get("myCommits", 0)
+        tier = 1 if r["name"] in MID_LAST else (0 if commits >= 10 else 2)
+        return (-tier, commits, r.get("pushedAt", ""))
+    repos.sort(key=sort_key, reverse=True)
     cal = user["contributionsCollection"]["contributionCalendar"]
     data = {"repos": repos, "calendar": flatten(cal), "years": fetch_past_years(token) if SHOW_PAST_YEARS else []}
     CACHE.write_text(json.dumps(data, indent=1))   # fallback for runs where the API fails

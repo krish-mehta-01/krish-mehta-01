@@ -87,37 +87,6 @@
    "myCommits": 145
   },
   {
-   "name": "LeetCode",
-   "description": "A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)",
-   "url": "https://github.com/krish-mehta-01/LeetCode",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-12-15T11:56:30Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "Java"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 9118,
-      "node": {
-       "name": "Java"
-      }
-     },
-     {
-      "size": 200,
-      "node": {
-       "name": "JavaScript"
-      }
-     }
-    ]
-   },
-   "myCommits": 135
-  },
-  {
    "name": "FarmConnect",
    "description": "Two-sided farmer-to-buyer marketplace & farm finance suite in 20 Indian languages with AI crop advisor (React, TypeScript, Supabase, Capacitor).",
    "url": "https://connect-farmconnect.web.app",
@@ -165,43 +134,6 @@
     ]
    },
    "myCommits": 60
-  },
-  {
-   "name": "krishmehta.xyz",
-   "description": "Personal site + on-site contact hub (React/Three.js frontend, Express backend)",
-   "url": "https://www.krishmehta.xyz",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-11-27T10:51:45Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "JavaScript"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 245384,
-      "node": {
-       "name": "JavaScript"
-      }
-     },
-     {
-      "size": 71999,
-      "node": {
-       "name": "CSS"
-      }
-     },
-     {
-      "size": 6209,
-      "node": {
-       "name": "HTML"
-      }
-     }
-    ]
-   },
-   "myCommits": 51
   },
   {
    "name": "KRISH",
@@ -640,6 +572,74 @@
    "myCommits": 12
   },
   {
+   "name": "LeetCode",
+   "description": "A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)",
+   "url": "https://github.com/krish-mehta-01/LeetCode",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-15T11:56:30Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "Java"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 9118,
+      "node": {
+       "name": "Java"
+      }
+     },
+     {
+      "size": 200,
+      "node": {
+       "name": "JavaScript"
+      }
+     }
+    ]
+   },
+   "myCommits": 135
+  },
+  {
+   "name": "krishmehta.xyz",
+   "description": "Personal site + on-site contact hub (React/Three.js frontend, Express backend)",
+   "url": "https://www.krishmehta.xyz",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-15T12:08:21Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 245384,
+      "node": {
+       "name": "JavaScript"
+      }
+     },
+     {
+      "size": 71999,
+      "node": {
+       "name": "CSS"
+      }
+     },
+     {
+      "size": 6209,
+      "node": {
+       "name": "HTML"
+      }
+     }
+    ]
+   },
+   "myCommits": 51
+  },
+  {
    "name": "Amdox-AI-Optimizer-Internship",
    "description": "AI task optimizer that reads emotion from text, face and speech, recommends tasks and flags burnout to HR (Amdox internship).",
    "url": "https://github.com/krish-mehta-01/Amdox-AI-Optimizer-Internship",
@@ -781,7 +781,7 @@
   }
  ],
  "calendar": {
-  "total": 1068,
+  "total": 713,
   "days": [
    {
     "contributionCount": 0,
@@ -1092,11 +1092,11 @@
     "date": "2026-02-28"
    },
    {
-    "contributionCount": 10,
+    "contributionCount": 0,
     "date": "2026-03-01"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-03-02"
    },
    {
@@ -1640,7 +1640,7 @@
     "date": "2026-07-15"
    },
    {
-    "contributionCount": 5,
+    "contributionCount": 0,
     "date": "2026-07-16"
    },
    {
@@ -1692,11 +1692,11 @@
     "date": "2026-07-28"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 0,
     "date": "2026-07-29"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-07-30"
    },
    {
@@ -1708,7 +1708,7 @@
     "date": "2026-08-01"
    },
    {
-    "contributionCount": 22,
+    "contributionCount": 0,
     "date": "2026-08-02"
    },
    {
@@ -1736,7 +1736,7 @@
     "date": "2026-08-08"
    },
    {
-    "contributionCount": 9,
+    "contributionCount": 0,
     "date": "2026-08-09"
    },
    {
@@ -1744,7 +1744,7 @@
     "date": "2026-08-10"
    },
    {
-    "contributionCount": 8,
+    "contributionCount": 4,
     "date": "2026-08-11"
    },
    {
@@ -1776,11 +1776,11 @@
     "date": "2026-08-18"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 1,
     "date": "2026-08-19"
    },
    {
-    "contributionCount": 16,
+    "contributionCount": 0,
     "date": "2026-08-20"
    },
    {
@@ -1788,7 +1788,7 @@
     "date": "2026-08-21"
    },
    {
-    "contributionCount": 5,
+    "contributionCount": 0,
     "date": "2026-08-22"
    },
    {
@@ -1824,15 +1824,15 @@
     "date": "2026-08-30"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-08-31"
    },
    {
-    "contributionCount": 17,
+    "contributionCount": 12,
     "date": "2026-09-01"
    },
    {
-    "contributionCount": 13,
+    "contributionCount": 4,
     "date": "2026-09-02"
    },
    {
@@ -1840,11 +1840,11 @@
     "date": "2026-09-03"
    },
    {
-    "contributionCount": 20,
+    "contributionCount": 16,
     "date": "2026-09-04"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 4,
     "date": "2026-09-05"
    },
    {
@@ -1892,11 +1892,11 @@
     "date": "2026-09-16"
    },
    {
-    "contributionCount": 9,
+    "contributionCount": 0,
     "date": "2026-09-17"
    },
    {
-    "contributionCount": 11,
+    "contributionCount": 9,
     "date": "2026-09-18"
    },
    {
@@ -1908,15 +1908,15 @@
     "date": "2026-09-20"
    },
    {
-    "contributionCount": 8,
+    "contributionCount": 6,
     "date": "2026-09-21"
    },
    {
-    "contributionCount": 25,
+    "contributionCount": 1,
     "date": "2026-09-22"
    },
    {
-    "contributionCount": 26,
+    "contributionCount": 18,
     "date": "2026-09-23"
    },
    {
@@ -1948,35 +1948,35 @@
     "date": "2026-09-30"
    },
    {
-    "contributionCount": 44,
+    "contributionCount": 31,
     "date": "2026-10-01"
    },
    {
-    "contributionCount": 70,
+    "contributionCount": 10,
     "date": "2026-10-02"
    },
    {
-    "contributionCount": 22,
+    "contributionCount": 6,
     "date": "2026-10-03"
    },
    {
-    "contributionCount": 8,
+    "contributionCount": 4,
     "date": "2026-10-04"
    },
    {
-    "contributionCount": 15,
+    "contributionCount": 9,
     "date": "2026-10-05"
    },
    {
-    "contributionCount": 41,
+    "contributionCount": 27,
     "date": "2026-10-06"
    },
    {
-    "contributionCount": 13,
+    "contributionCount": 5,
     "date": "2026-10-07"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 2,
     "date": "2026-10-08"
    },
    {
@@ -1996,7 +1996,7 @@
     "date": "2026-10-12"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 1,
     "date": "2026-10-13"
    },
    {
@@ -2004,7 +2004,7 @@
     "date": "2026-10-14"
    },
    {
-    "contributionCount": 1,
+    "contributionCount": 0,
     "date": "2026-10-15"
    },
    {
@@ -2024,11 +2024,11 @@
     "date": "2026-10-19"
    },
    {
-    "contributionCount": 6,
+    "contributionCount": 4,
     "date": "2026-10-20"
    },
    {
-    "contributionCount": 15,
+    "contributionCount": 9,
     "date": "2026-10-21"
    },
    {
@@ -2036,15 +2036,15 @@
     "date": "2026-10-22"
    },
    {
-    "contributionCount": 3,
+    "contributionCount": 1,
     "date": "2026-10-23"
    },
    {
-    "contributionCount": 13,
+    "contributionCount": 0,
     "date": "2026-10-24"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-10-25"
    },
    {
@@ -2052,7 +2052,7 @@
     "date": "2026-10-26"
    },
    {
-    "contributionCount": 6,
+    "contributionCount": 1,
     "date": "2026-10-27"
    },
    {
@@ -2060,7 +2060,7 @@
     "date": "2026-10-28"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 6,
     "date": "2026-10-29"
    },
    {
@@ -2072,7 +2072,7 @@
     "date": "2026-10-31"
    },
    {
-    "contributionCount": 5,
+    "contributionCount": 0,
     "date": "2026-11-01"
    },
    {
@@ -2080,7 +2080,7 @@
     "date": "2026-11-02"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 1,
     "date": "2026-11-03"
    },
    {
@@ -2128,11 +2128,11 @@
     "date": "2026-11-14"
    },
    {
-    "contributionCount": 20,
+    "contributionCount": 13,
     "date": "2026-11-15"
    },
    {
-    "contributionCount": 11,
+    "contributionCount": 0,
     "date": "2026-11-16"
    },
    {
@@ -2144,7 +2144,7 @@
     "date": "2026-11-18"
    },
    {
-    "contributionCount": 1,
+    "contributionCount": 0,
     "date": "2026-11-19"
    },
    {
@@ -2164,11 +2164,11 @@
     "date": "2026-11-23"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-11-24"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 0,
     "date": "2026-11-25"
    },
    {
@@ -2176,11 +2176,11 @@
     "date": "2026-11-26"
    },
    {
-    "contributionCount": 3,
+    "contributionCount": 1,
     "date": "2026-11-27"
    },
    {
-    "contributionCount": 9,
+    "contributionCount": 8,
     "date": "2026-11-28"
    },
    {
@@ -2192,11 +2192,11 @@
     "date": "2026-11-30"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-12-01"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-12-02"
    },
    {
@@ -2216,7 +2216,7 @@
     "date": "2026-12-06"
    },
    {
-    "contributionCount": 19,
+    "contributionCount": 16,
     "date": "2026-12-07"
    },
    {
