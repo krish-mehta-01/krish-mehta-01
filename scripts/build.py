@@ -337,21 +337,48 @@ def project(t, p, dark):
 
 # ── repository cards (live data) ────────────────────────────────────────────
 # Shown first, in this order; every other public repo follows, newest push first.
-PRIORITY = ["mini-nse", "TOP", "Swasthya-Sathi", "Mansakha", "FarmConnect", "Restora"]
+PRIORITY = [
+    "mini-nse",
+    "mehta-racing-f1",
+    "SIMGuard-Capstone-II",
+    "Mansakha",
+    "FarmConnect",
+    "than-devta-dairy",
+    "TOP",
+    "Swasthya-Sathi",
+    "KRISH",
+    "Restora",
+]
 HIDDEN = {"Farm-Connect-", "Sleep-Wellness-App"}   # teammate copies / older versions I'd rather not link to
 # Private repos to show anyway: (repo, link visitors get, description[, display name]).
 # repo is "name" for my own repos or "owner/name" for a team repo hosted by someone else.
 PRIVATE_SHOWCASE = [
+    ("mehta-racing-f1", "https://krishf1.web.app",
+     "F1 career & pit-wall race simulator (FastAPI, React, WebSockets) with calibrated lap-time, pit-loss, tyre & overtaking models."),
+    ("than-devta-dairy", "https://than-devta-dairy.vercel.app",
+     "Offline-first milk co-operative app & portal (React 19, IndexedDB, TiDB, AES-256-GCM encryption, Capacitor Android)."),
     ("TOP", "https://www.krishmehta.xyz/#work",
      "TOP: Tactical Optimization during the time-Out Period. ML models and a decision engine that recommend a coach's next move at a strategic timeout."),
     ("Swasthya-Sathi", "https://www.krishmehta.xyz/#work",
      "Health management platform linking village sub-centres to district and state officials. 16 roles, offline sync, Gemini AI triage. Live on Zoho Catalyst."),
-    ("FarmConnect", "https://www.krishmehta.xyz/#work",
-     "A marketplace where farmers sell directly to buyers, with a dashboard for managing listings and orders."),
+    ("FarmConnect", "https://connect-farmconnect.web.app",
+     "Two-sided farmer-to-buyer marketplace & farm finance suite in 20 Indian languages with AI crop advisor (React, TypeScript, Supabase, Capacitor)."),
+    ("KRISH", "https://www.krishmehta.xyz/#work",
+     "JARVIS-style desktop & Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony."),
+    ("INNOVATE-Website", "https://rmk-innovate.web.app",
+     "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend."),
     ("Dhanesh45/restora", "https://github.com/Dhanesh45/restora",
      "Sleep-improvement app: sleep tracking, bedtime stories, calming sounds and voice-cloned lullabies. I built its wellness module.",
      "Restora"),
 ]
+# Fallback descriptions for public repos whose GitHub description is blank.
+PUBLIC_DESCRIPTIONS = {
+    "Mansakha": "SIH 2026 mental-health monitoring & distress prediction for SC/ST Act survivors (React Native, React, Node.js, Ollama, Supabase).",
+    "SIMGuard-Capstone-II": "Blockchain-secured SIM-swap fraud detection with XGBoost (0.948 ROC-AUC), TreeSHAP explainability, Solidity audit log & React demo.",
+    "rmk-jr-hackathon-2026": "Dual-dashboard portal for RMK Junior Hackathon 2026 (72 teams, Team ID + mobile auth, universal QR check-in, TiDB, Excel exports).",
+    "Rmk-innovate": "Official portal for RMK Innovate 2026 hackathon (live timeline, tracks, pre-event sessions & shortlisted teams).",
+    "PragatiMitra-Application": "Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input & PDF compilation.",
+}
 REPO_FIELDS = """name description url stargazerCount forkCount pushedAt owner { login }
   primaryLanguage { name }
   languages(first: 5, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } }"""
@@ -434,6 +461,9 @@ def fetch_repos():
         if node:
             repos.append(dict(node, url=link, description=node.get("description") or desc,
                               name=display[0] if display else node["name"]))
+    for r in repos:
+        if not r.get("description") and r["name"] in PUBLIC_DESCRIPTIONS:
+            r["description"] = PUBLIC_DESCRIPTIONS[r["name"]]
     repos.sort(key=lambda r: (PRIORITY.index(r["name"]) if r["name"] in PRIORITY else len(PRIORITY)))
     cal = user["contributionsCollection"]["contributionCalendar"]
     data = {"repos": repos, "calendar": flatten(cal), "years": fetch_past_years(token) if SHOW_PAST_YEARS else []}
@@ -1042,11 +1072,25 @@ def write_readme(repos, has_cal, has_lc, past_years=()):
         "**I'm Krish: part curiosity, part chaos, fully dependable when it counts.**",
         "My browser has more open tabs than my brain has excuses, I learn whatever the problem needs, and I'd "
         "rather laugh through a midnight deploy than panic through it. Easygoing most days. Locked in when it matters.",
-        "**Right now, quantitative trading excites me.** My latest project, "
-        "[Mini NSE](https://github.com/krish-mehta-01/mini-nse), is a C++20 engine that reproduces how India's National "
-        "Stock Exchange opens each morning (the pre-open call auction and the order book) and matches NSE's own opening "
-        "price on 327 of 329 checks on real data. [Step through a trading morning →](https://krish-mehta-01.github.io/mini-nse/)",
-        "**Research:** My paper, *\"Iterative Run Reversal Sort (IRRIS): a formal specification, complexity analysis and empirical evaluation\"*, is published in the **IEEE Conference** series and indexed on [IEEE Xplore (11759182)](https://ieeexplore.ieee.org/document/11759182).",
+        "### Quant, Simulation & Systems" + NL +
+        "- **[Mini NSE](https://github.com/krish-mehta-01/mini-nse)** — C++20 engine reproducing NSE's pre-open call auction and 9:15 order book; matches NSE's opening price on **327 of 329** real checks, **0 mismatches** vs Python across 20,000 random mornings, **176 ns p50** new-order latency. ([Live morning viewer →](https://krish-mehta-01.github.io/mini-nse/))" + NL +
+        "- **[Mehta Racing — F1 Strategy Lab](https://krishf1.web.app)** — F1 career & pit-wall simulator (`FastAPI`, `React`, `WebSockets`) built on OpenF1, Jolpica & Open-Meteo telemetry with calibrated lap-time, pit-loss, tyre & overtaking models (`338` tests)." + NL +
+        "- **[SIMGuard](https://github.com/krish-mehta-01/SIMGuard-Capstone-II)** — Blockchain-secured SIM-swap fraud detection with XGBoost (**0.948 ROC-AUC**), TreeSHAP explainability, 3-tier risk policy & Solidity audit log (`FastAPI`, `React`).",
+        "### Research & ML" + NL +
+        "- **IEEE Conference (Published):** *\"Iterative Run Reversal Sort (IRRIS): a formal specification, complexity analysis and empirical evaluation\"* — [IEEE Xplore (11759182)](https://ieeexplore.ieee.org/document/11759182) · [IEEE Author Profile](https://ieeexplore.ieee.org/author/37089131823) (with M. Kanniga Parameshwari, Yukesh J, Pravin P, Krishanth G & Sudhir R)." + NL +
+        "- **Springer Journal (Under revision):** Tea leaf disease classification via YOLOv26m lesion cropping + ConvNeXtV2–Swin Transformer ensemble (**97.75% accuracy**) and real-time YOLOv26m detection (**98.8% accuracy**) — [open datasets](https://github.com/krish-mehta-01/yolo26-convnextv2-swin-tea)." + NL +
+        "- **TOP — IPL T20 AI Coach:** 28 ML models trained on 1,212 T20 matches (~288k deliveries) for tactical timeout decisions, evaluated across 7,499 over breaks (*BOLT*)." + NL +
+        "- **Dental ML (`DentaMetric AI`):** Periodontal radiograph landmarking (CEJ, bone crest, root apex) & bone-loss estimation using YOLO26m-seg + ResNet-34 U-Net with an active-learning clinical review app.",
+        "### Shipped Products & Platforms" + NL +
+        "- **[Mansakha](https://github.com/Ganga9115/Mansakha)** *(SIH 2026)* — Mental-health monitoring & distress prediction for SC/ST Act survivors (`React Native`, `React`, `Node.js`, `Ollama`, `Supabase`)." + NL +
+        "- **[FarmConnect](https://connect-farmconnect.web.app)** — Two-sided farmer-to-buyer marketplace & farm finance suite in 20 Indian languages with AI crop advisor (`React`, `TypeScript`, `Supabase`, `Capacitor`)." + NL +
+        "- **[Doodh Sabha (`Manoj`)](https://than-devta-dairy.vercel.app)** — Offline-first milk society app & web portal for a village dairy co-operative in Shimla (`React 19`, `IndexedDB`, `TiDB`, AES-256-GCM encryption, `Capacitor`)." + NL +
+        "- **[MTutor](https://rhythm-rhyma.vercel.app)** — Voice-first talking computer tutor for Class 2–4 students (`Gemini Flash` + `TTS`, browser `Silero VAD`, `TiDB`)." + NL +
+        "- **Swasthya Sathi** — 16-role village-to-state health management PWA on Zoho Catalyst with offline sync & Gemini triage." + NL +
+        "- **K.R.I.S.H** — JARVIS-style desktop & Android voice assistant (`Gemini 2.5 Live` native audio, `PyWebView`, `Capacitor`, `Sarvam AI` telephony)." + NL +
+        "- **RMK Hackathon & Innovate Suites** — Multi-portal hackathon platforms ([`rmk-jr-hackathon-2026`](https://github.com/krish-mehta-01/rmk-jr-hackathon-2026), [RMK Innovate](https://rmk-innovate.web.app)) with role isolation, QR check-in, jury allocation & TiDB backends.",
+        "### Experience" + NL +
+        "**5 internships:** RMKEC – AICTE IDEA Lab *(Full-Stack, PragatiMitra, Jul 2026)* · QSkill *(AI/ML, Jun 2026)* · Infosys Springboard *(Python, TruthGuard, Dec 2025 – Feb 2026)* · Amdox Technologies *(Data Science, Jan 2026)* · Cognifyz Technologies *(Data Analysis, Jun 2025)*.",
     ]
     parts += [pic("h-skills", "Skills", "100%"), pic("skills", "Skills: " + ", ".join(sk[0] for sk in SKILLS), "100%")]
     if has_cal:

@@ -49,6 +49,234 @@
    }
   },
   {
+   "name": "mehta-racing-f1",
+   "description": "F1 career & pit-wall race simulator (FastAPI, React, WebSockets) with calibrated lap-time, pit-loss, tyre & overtaking models.",
+   "url": "https://krishf1.web.app",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-07T12:38:00Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 1824055,
+      "node": {
+       "name": "TypeScript"
+      }
+     },
+     {
+      "size": 856733,
+      "node": {
+       "name": "Python"
+      }
+     },
+     {
+      "size": 2677,
+      "node": {
+       "name": "PowerShell"
+      }
+     },
+     {
+      "size": 2067,
+      "node": {
+       "name": "CSS"
+      }
+     },
+     {
+      "size": 1348,
+      "node": {
+       "name": "JavaScript"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "SIMGuard-Capstone-II",
+   "description": "Blockchain-secured SIM-swap fraud detection with XGBoost (0.948 ROC-AUC), TreeSHAP explainability, Solidity audit log & React demo.",
+   "url": "https://github.com/krish-mehta-01/SIMGuard-Capstone-II",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-11-04T17:16:15Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "Python"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 396929,
+      "node": {
+       "name": "Python"
+      }
+     },
+     {
+      "size": 55990,
+      "node": {
+       "name": "CSS"
+      }
+     },
+     {
+      "size": 40705,
+      "node": {
+       "name": "HTML"
+      }
+     },
+     {
+      "size": 33588,
+      "node": {
+       "name": "JavaScript"
+      }
+     },
+     {
+      "size": 6890,
+      "node": {
+       "name": "Solidity"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Mansakha",
+   "description": "SIH 2026 mental-health monitoring & distress prediction for SC/ST Act survivors (React Native, React, Node.js, Ollama, Supabase).",
+   "url": "https://github.com/Ganga9115/Mansakha",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-10-26T14:29:30Z",
+   "owner": {
+    "login": "Ganga9115"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 3608386,
+      "node": {
+       "name": "JavaScript"
+      }
+     },
+     {
+      "size": 248066,
+      "node": {
+       "name": "Python"
+      }
+     },
+     {
+      "size": 78659,
+      "node": {
+       "name": "PLpgSQL"
+      }
+     },
+     {
+      "size": 17564,
+      "node": {
+       "name": "Jupyter Notebook"
+      }
+     },
+     {
+      "size": 10890,
+      "node": {
+       "name": "HTML"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "FarmConnect",
+   "description": "Two-sided farmer-to-buyer marketplace & farm finance suite in 20 Indian languages with AI crop advisor (React, TypeScript, Supabase, Capacitor).",
+   "url": "https://connect-farmconnect.web.app",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-07T12:04:56Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 1101623,
+      "node": {
+       "name": "TypeScript"
+      }
+     },
+     {
+      "size": 95349,
+      "node": {
+       "name": "JavaScript"
+      }
+     },
+     {
+      "size": 45603,
+      "node": {
+       "name": "Python"
+      }
+     },
+     {
+      "size": 21404,
+      "node": {
+       "name": "PLpgSQL"
+      }
+     },
+     {
+      "size": 5782,
+      "node": {
+       "name": "CSS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "than-devta-dairy",
+   "description": "Than Devta Doodh Sabha: milk society app for the village secretary",
+   "url": "https://than-devta-dairy.vercel.app",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-10-24T14:29:13Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 357635,
+      "node": {
+       "name": "TypeScript"
+      }
+     },
+     {
+      "size": 36817,
+      "node": {
+       "name": "CSS"
+      }
+     },
+     {
+      "size": 432,
+      "node": {
+       "name": "HTML"
+      }
+     }
+    ]
+   }
+  },
+  {
    "name": "TOP",
    "description": "TOP \u2014 Tactical Optimization during the time-Out Period: ML models + a decision engine that recommend one tactical action for cricket coaches from the live match state.",
    "url": "https://www.krishmehta.xyz/#work",
@@ -133,94 +361,46 @@
    }
   },
   {
-   "name": "Mansakha",
-   "description": null,
-   "url": "https://github.com/Ganga9115/Mansakha",
+   "name": "KRISH",
+   "description": "JARVIS-style desktop & Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony.",
+   "url": "https://www.krishmehta.xyz/#work",
    "stargazerCount": 0,
    "forkCount": 0,
-   "pushedAt": "2026-10-26T14:29:30Z",
+   "pushedAt": "2026-11-19T03:10:07Z",
    "owner": {
-    "login": "Ganga9115"
+    "login": "krish-mehta-01"
    },
    "primaryLanguage": {
-    "name": "JavaScript"
+    "name": "Python"
    },
    "languages": {
     "edges": [
      {
-      "size": 3608386,
-      "node": {
-       "name": "JavaScript"
-      }
-     },
-     {
-      "size": 248066,
+      "size": 1068050,
       "node": {
        "name": "Python"
       }
      },
      {
-      "size": 78659,
-      "node": {
-       "name": "PLpgSQL"
-      }
-     },
-     {
-      "size": 17564,
-      "node": {
-       "name": "Jupyter Notebook"
-      }
-     },
-     {
-      "size": 10890,
-      "node": {
-       "name": "HTML"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "name": "FarmConnect",
-   "description": "A marketplace where farmers sell directly to buyers, with a dashboard for managing listings and orders.",
-   "url": "https://www.krishmehta.xyz/#work",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-12-07T12:04:56Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "TypeScript"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 1101623,
+      "size": 176380,
       "node": {
        "name": "TypeScript"
       }
      },
      {
-      "size": 95349,
+      "size": 66221,
       "node": {
        "name": "JavaScript"
       }
      },
      {
-      "size": 45603,
+      "size": 37563,
       "node": {
-       "name": "Python"
+       "name": "Java"
       }
      },
      {
-      "size": 21404,
-      "node": {
-       "name": "PLpgSQL"
-      }
-     },
-     {
-      "size": 5782,
+      "size": 31453,
       "node": {
        "name": "CSS"
       }
@@ -308,7 +488,7 @@
   },
   {
    "name": "rmk-jr-hackathon-2026",
-   "description": null,
+   "description": "Dual-dashboard portal for RMK Junior Hackathon 2026 (72 teams, Team ID + mobile auth, universal QR check-in, TiDB, Excel exports).",
    "url": "https://github.com/krish-mehta-01/rmk-jr-hackathon-2026",
    "stargazerCount": 0,
    "forkCount": 0,
@@ -337,54 +517,6 @@
       "size": 148108,
       "node": {
        "name": "HTML"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "name": "SIMGuard-Capstone-II",
-   "description": null,
-   "url": "https://github.com/krish-mehta-01/SIMGuard-Capstone-II",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-11-04T17:16:15Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "Python"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 396929,
-      "node": {
-       "name": "Python"
-      }
-     },
-     {
-      "size": 55990,
-      "node": {
-       "name": "CSS"
-      }
-     },
-     {
-      "size": 40705,
-      "node": {
-       "name": "HTML"
-      }
-     },
-     {
-      "size": 33588,
-      "node": {
-       "name": "JavaScript"
-      }
-     },
-     {
-      "size": 6890,
-      "node": {
-       "name": "Solidity"
       }
      }
     ]
@@ -515,7 +647,7 @@
   },
   {
    "name": "Rmk-innovate",
-   "description": null,
+   "description": "Official portal for RMK Innovate 2026 hackathon (live timeline, tracks, pre-event sessions & shortlisted teams).",
    "url": "https://github.com/Pravinprabu/Rmk-innovate",
    "stargazerCount": 0,
    "forkCount": 0,
@@ -551,7 +683,7 @@
   },
   {
    "name": "PragatiMitra-Application",
-   "description": null,
+   "description": "Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input & PDF compilation.",
    "url": "https://github.com/RithikRaja28/PragatiMitra-Application",
    "stargazerCount": 0,
    "forkCount": 0,
@@ -590,10 +722,46 @@
      }
     ]
    }
+  },
+  {
+   "name": "INNOVATE-Website",
+   "description": "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend.",
+   "url": "https://rmk-innovate.web.app",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-14T07:01:20Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 956267,
+      "node": {
+       "name": "JavaScript"
+      }
+     },
+     {
+      "size": 231329,
+      "node": {
+       "name": "CSS"
+      }
+     },
+     {
+      "size": 150833,
+      "node": {
+       "name": "HTML"
+      }
+     }
+    ]
+   }
   }
  ],
  "calendar": {
-  "total": 1062,
+  "total": 707,
   "days": [
    {
     "contributionCount": 0,
@@ -904,11 +1072,11 @@
     "date": "2026-02-28"
    },
    {
-    "contributionCount": 10,
+    "contributionCount": 0,
     "date": "2026-03-01"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-03-02"
    },
    {
@@ -1452,7 +1620,7 @@
     "date": "2026-07-15"
    },
    {
-    "contributionCount": 5,
+    "contributionCount": 0,
     "date": "2026-07-16"
    },
    {
@@ -1504,11 +1672,11 @@
     "date": "2026-07-28"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 0,
     "date": "2026-07-29"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-07-30"
    },
    {
@@ -1520,7 +1688,7 @@
     "date": "2026-08-01"
    },
    {
-    "contributionCount": 22,
+    "contributionCount": 0,
     "date": "2026-08-02"
    },
    {
@@ -1548,7 +1716,7 @@
     "date": "2026-08-08"
    },
    {
-    "contributionCount": 9,
+    "contributionCount": 0,
     "date": "2026-08-09"
    },
    {
@@ -1556,7 +1724,7 @@
     "date": "2026-08-10"
    },
    {
-    "contributionCount": 8,
+    "contributionCount": 4,
     "date": "2026-08-11"
    },
    {
@@ -1588,11 +1756,11 @@
     "date": "2026-08-18"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 1,
     "date": "2026-08-19"
    },
    {
-    "contributionCount": 16,
+    "contributionCount": 0,
     "date": "2026-08-20"
    },
    {
@@ -1600,7 +1768,7 @@
     "date": "2026-08-21"
    },
    {
-    "contributionCount": 5,
+    "contributionCount": 0,
     "date": "2026-08-22"
    },
    {
@@ -1636,15 +1804,15 @@
     "date": "2026-08-30"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-08-31"
    },
    {
-    "contributionCount": 17,
+    "contributionCount": 12,
     "date": "2026-09-01"
    },
    {
-    "contributionCount": 13,
+    "contributionCount": 4,
     "date": "2026-09-02"
    },
    {
@@ -1652,11 +1820,11 @@
     "date": "2026-09-03"
    },
    {
-    "contributionCount": 20,
+    "contributionCount": 16,
     "date": "2026-09-04"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 4,
     "date": "2026-09-05"
    },
    {
@@ -1704,11 +1872,11 @@
     "date": "2026-09-16"
    },
    {
-    "contributionCount": 9,
+    "contributionCount": 0,
     "date": "2026-09-17"
    },
    {
-    "contributionCount": 11,
+    "contributionCount": 9,
     "date": "2026-09-18"
    },
    {
@@ -1720,15 +1888,15 @@
     "date": "2026-09-20"
    },
    {
-    "contributionCount": 8,
+    "contributionCount": 6,
     "date": "2026-09-21"
    },
    {
-    "contributionCount": 25,
+    "contributionCount": 1,
     "date": "2026-09-22"
    },
    {
-    "contributionCount": 26,
+    "contributionCount": 18,
     "date": "2026-09-23"
    },
    {
@@ -1760,35 +1928,35 @@
     "date": "2026-09-30"
    },
    {
-    "contributionCount": 44,
+    "contributionCount": 31,
     "date": "2026-10-01"
    },
    {
-    "contributionCount": 70,
+    "contributionCount": 10,
     "date": "2026-10-02"
    },
    {
-    "contributionCount": 22,
+    "contributionCount": 6,
     "date": "2026-10-03"
    },
    {
-    "contributionCount": 8,
+    "contributionCount": 4,
     "date": "2026-10-04"
    },
    {
-    "contributionCount": 15,
+    "contributionCount": 9,
     "date": "2026-10-05"
    },
    {
-    "contributionCount": 41,
+    "contributionCount": 27,
     "date": "2026-10-06"
    },
    {
-    "contributionCount": 13,
+    "contributionCount": 5,
     "date": "2026-10-07"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 2,
     "date": "2026-10-08"
    },
    {
@@ -1808,7 +1976,7 @@
     "date": "2026-10-12"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 1,
     "date": "2026-10-13"
    },
    {
@@ -1816,7 +1984,7 @@
     "date": "2026-10-14"
    },
    {
-    "contributionCount": 1,
+    "contributionCount": 0,
     "date": "2026-10-15"
    },
    {
@@ -1836,11 +2004,11 @@
     "date": "2026-10-19"
    },
    {
-    "contributionCount": 6,
+    "contributionCount": 4,
     "date": "2026-10-20"
    },
    {
-    "contributionCount": 15,
+    "contributionCount": 9,
     "date": "2026-10-21"
    },
    {
@@ -1848,15 +2016,15 @@
     "date": "2026-10-22"
    },
    {
-    "contributionCount": 3,
+    "contributionCount": 1,
     "date": "2026-10-23"
    },
    {
-    "contributionCount": 13,
+    "contributionCount": 0,
     "date": "2026-10-24"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-10-25"
    },
    {
@@ -1864,7 +2032,7 @@
     "date": "2026-10-26"
    },
    {
-    "contributionCount": 6,
+    "contributionCount": 1,
     "date": "2026-10-27"
    },
    {
@@ -1872,7 +2040,7 @@
     "date": "2026-10-28"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 6,
     "date": "2026-10-29"
    },
    {
@@ -1884,7 +2052,7 @@
     "date": "2026-10-31"
    },
    {
-    "contributionCount": 5,
+    "contributionCount": 0,
     "date": "2026-11-01"
    },
    {
@@ -1892,7 +2060,7 @@
     "date": "2026-11-02"
    },
    {
-    "contributionCount": 7,
+    "contributionCount": 1,
     "date": "2026-11-03"
    },
    {
@@ -1940,11 +2108,11 @@
     "date": "2026-11-14"
    },
    {
-    "contributionCount": 20,
+    "contributionCount": 13,
     "date": "2026-11-15"
    },
    {
-    "contributionCount": 11,
+    "contributionCount": 0,
     "date": "2026-11-16"
    },
    {
@@ -1956,7 +2124,7 @@
     "date": "2026-11-18"
    },
    {
-    "contributionCount": 1,
+    "contributionCount": 0,
     "date": "2026-11-19"
    },
    {
@@ -1976,11 +2144,11 @@
     "date": "2026-11-23"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-11-24"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 0,
     "date": "2026-11-25"
    },
    {
@@ -1988,11 +2156,11 @@
     "date": "2026-11-26"
    },
    {
-    "contributionCount": 3,
+    "contributionCount": 1,
     "date": "2026-11-27"
    },
    {
-    "contributionCount": 9,
+    "contributionCount": 8,
     "date": "2026-11-28"
    },
    {
@@ -2004,11 +2172,11 @@
     "date": "2026-11-30"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-12-01"
    },
    {
-    "contributionCount": 2,
+    "contributionCount": 0,
     "date": "2026-12-02"
    },
    {
@@ -2028,7 +2196,7 @@
     "date": "2026-12-06"
    },
    {
-    "contributionCount": 19,
+    "contributionCount": 16,
     "date": "2026-12-07"
    },
    {
@@ -2058,6 +2226,10 @@
    {
     "contributionCount": 6,
     "date": "2026-12-14"
+   },
+   {
+    "contributionCount": 0,
+    "date": "2026-12-15"
    }
   ]
  },
