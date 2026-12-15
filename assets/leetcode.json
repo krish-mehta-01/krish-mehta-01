@@ -25,8 +25,8 @@
    "acSubmissionNum": [
     {
      "difficulty": "All",
-     "count": 61,
-     "submissions": 185
+     "count": 62,
+     "submissions": 186
     },
     {
      "difficulty": "Easy",
@@ -40,15 +40,15 @@
     },
     {
      "difficulty": "Hard",
-     "count": 6,
-     "submissions": 22
+     "count": 7,
+     "submissions": 23
     }
    ],
    "totalSubmissionNum": [
     {
      "difficulty": "All",
-     "count": 63,
-     "submissions": 224
+     "count": 64,
+     "submissions": 225
     },
     {
      "difficulty": "Easy",
@@ -62,13 +62,17 @@
     },
     {
      "difficulty": "Hard",
-     "count": 6,
-     "submissions": 25
+     "count": 7,
+     "submissions": 26
     }
    ]
   }
  },
  "recentAcSubmissionList": [
+  {
+   "title": "Max Points on a Line",
+   "timestamp": "1797335777"
+  },
   {
    "title": "Climbing Stairs",
    "timestamp": "1797226282"
@@ -76,10 +80,6 @@
   {
    "title": "Sqrt(x)",
    "timestamp": "1797147076"
-  },
-  {
-   "title": "Add Binary",
-   "timestamp": "1797083802"
   }
  ]
 }
