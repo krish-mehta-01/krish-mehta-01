@@ -13,6 +13,7 @@ import json
 import math
 import os
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
@@ -336,37 +337,28 @@ def project(t, p, dark):
 
 
 # ── repository cards (live data) ────────────────────────────────────────────
-# Shown first, in this order; every other public repo follows, newest push first.
-PRIORITY = [
-    "mini-nse",
-    "mehta-racing-f1",
-    "SIMGuard-Capstone-II",
-    "Mansakha",
-    "FarmConnect",
-    "than-devta-dairy",
-    "TOP",
-    "Swasthya-Sathi",
-    "KRISH",
-    "Restora",
-]
-HIDDEN = {"Farm-Connect-", "Sleep-Wellness-App"}   # teammate copies / older versions I'd rather not link to
+# Ordered dynamically top-to-bottom by Krish's commit count (then latest push).
+AUTHOR_EMAILS = {"krish.mehta.0105@gmail.com", "krishmehtad2@gmail.com"}
+HIDDEN = {"Farm-Connect-", "Sleep-Wellness-App", "Rmk-innovate"}   # teammate copies / older versions
 # Private repos to show anyway: (repo, link visitors get, description[, display name]).
 # repo is "name" for my own repos or "owner/name" for a team repo hosted by someone else.
 PRIVATE_SHOWCASE = [
-    ("mehta-racing-f1", "https://krishf1.web.app",
-     "F1 career & pit-wall race simulator (FastAPI, React, WebSockets) with calibrated lap-time, pit-loss, tyre & overtaking models."),
+    ("FarmConnect", "https://connect-farmconnect.web.app",
+     "Two-sided farmer-to-buyer marketplace & farm finance suite in 20 Indian languages with AI crop advisor (React, TypeScript, Supabase, Capacitor)."),
+    ("krishmehta.xyz", "https://www.krishmehta.xyz",
+     "Personal 3D portfolio & six-platform contact hub (React, Three.js, Express on Render, Telegram/WhatsApp/Discord relays, live LeetCode stats)."),
+    ("KRISH", "https://www.krishmehta.xyz/#work",
+     "JARVIS-style desktop & Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony."),
     ("than-devta-dairy", "https://than-devta-dairy.vercel.app",
      "Offline-first milk co-operative app & portal (React 19, IndexedDB, TiDB, AES-256-GCM encryption, Capacitor Android)."),
+    ("INNOVATE-Website", "https://rmk-innovate.web.app",
+     "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend."),
+    ("mehta-racing-f1", "https://krishf1.web.app",
+     "F1 career & pit-wall race simulator (FastAPI, React, WebSockets) with calibrated lap-time, pit-loss, tyre & overtaking models."),
     ("TOP", "https://www.krishmehta.xyz/#work",
      "TOP: Tactical Optimization during the time-Out Period. ML models and a decision engine that recommend a coach's next move at a strategic timeout."),
     ("Swasthya-Sathi", "https://www.krishmehta.xyz/#work",
      "Health management platform linking village sub-centres to district and state officials. 16 roles, offline sync, Gemini AI triage. Live on Zoho Catalyst."),
-    ("FarmConnect", "https://connect-farmconnect.web.app",
-     "Two-sided farmer-to-buyer marketplace & farm finance suite in 20 Indian languages with AI crop advisor (React, TypeScript, Supabase, Capacitor)."),
-    ("KRISH", "https://www.krishmehta.xyz/#work",
-     "JARVIS-style desktop & Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony."),
-    ("INNOVATE-Website", "https://rmk-innovate.web.app",
-     "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend."),
     ("Dhanesh45/restora", "https://github.com/Dhanesh45/restora",
      "Sleep-improvement app: sleep tracking, bedtime stories, calming sounds and voice-cloned lullabies. I built its wellness module.",
      "Restora"),
@@ -376,7 +368,6 @@ PUBLIC_DESCRIPTIONS = {
     "Mansakha": "SIH 2026 mental-health monitoring & distress prediction for SC/ST Act survivors (React Native, React, Node.js, Ollama, Supabase).",
     "SIMGuard-Capstone-II": "Blockchain-secured SIM-swap fraud detection with XGBoost (0.948 ROC-AUC), TreeSHAP explainability, Solidity audit log & React demo.",
     "rmk-jr-hackathon-2026": "Dual-dashboard portal for RMK Junior Hackathon 2026 (72 teams, Team ID + mobile auth, universal QR check-in, TiDB, Excel exports).",
-    "Rmk-innovate": "Official portal for RMK Innovate 2026 hackathon (live timeline, tracks, pre-event sessions & shortlisted teams).",
     "PragatiMitra-Application": "Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input & PDF compilation.",
 }
 REPO_FIELDS = """name description url stargazerCount forkCount pushedAt owner { login }
@@ -431,6 +422,29 @@ def fetch_past_years(token):
     return out
 
 
+def fetch_my_commits(token, owner, repo_name):
+    """Count Krish's commits on the default branch (matches login, name, or git emails)."""
+    url = f"https://api.github.com/repos/{owner}/{repo_name}/contributors?anon=1&per_page=100"
+    req = urllib.request.Request(url, headers={
+        "Authorization": f"bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "profile-readme-builder",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            rows = json.load(resp)
+    except Exception:
+        return 0
+    total = 0
+    for c in rows:
+        login = (c.get("login") or "").lower()
+        name = (c.get("name") or "").strip().lower()
+        email = (c.get("email") or "").strip().lower()
+        if login == LOGIN.lower() or name == "krish mehta" or email in AUTHOR_EMAILS:
+            total += int(c.get("contributions") or 0)
+    return total
+
+
 def fetch_repos():
     """All public, non-fork repos (minus this profile repo) plus the contribution calendar."""
     token = os.environ.get("GH_TOKEN")
@@ -460,11 +474,24 @@ def fetch_repos():
         node = data.get(f"p{i}")
         if node:
             repos.append(dict(node, url=link, description=node.get("description") or desc,
+                              repoSlug=node["name"],
                               name=display[0] if display else node["name"]))
     for r in repos:
         if not r.get("description") and r["name"] in PUBLIC_DESCRIPTIONS:
             r["description"] = PUBLIC_DESCRIPTIONS[r["name"]]
-    repos.sort(key=lambda r: (PRIORITY.index(r["name"]) if r["name"] in PRIORITY else len(PRIORITY)))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = {
+            pool.submit(
+                fetch_my_commits,
+                token,
+                (r.get("owner") or {}).get("login") or LOGIN,
+                r.pop("repoSlug", r["name"]),
+            ): r
+            for r in repos
+        }
+        for fut, r in futures.items():
+            r["myCommits"] = fut.result()
+    repos.sort(key=lambda r: (r.get("myCommits", 0), r.get("pushedAt", "")), reverse=True)
     cal = user["contributionsCollection"]["contributionCalendar"]
     data = {"repos": repos, "calendar": flatten(cal), "years": fetch_past_years(token) if SHOW_PAST_YEARS else []}
     CACHE.write_text(json.dumps(data, indent=1))   # fallback for runs where the API fails
@@ -488,6 +515,11 @@ def icon_fork(x, y, c):
     return (f'<g transform="translate({x} {y})" fill="none" stroke="{c}" stroke-width="1.4">'
             '<circle cx="3" cy="2.5" r="1.8"/><circle cx="11" cy="2.5" r="1.8"/><circle cx="7" cy="12" r="1.8"/>'
             '<path d="M3 4.3v1.5c0 1.6 1 2.4 2.5 2.4h3c1.5 0 2.5-.8 2.5-2.4V4.3M7 8.2v2"/></g>')
+
+
+def icon_commit(x, y, c):
+    return (f'<g transform="translate({x} {y})" fill="none" stroke="{c}" stroke-width="1.4" stroke-linecap="round">'
+            '<line x1="0" y1="7" x2="4" y2="7"/><circle cx="7" cy="7" r="3"/><line x1="10" y1="7" x2="14" y2="7"/></g>')
 
 
 # Each card gets its own hue so the grid doesn't read as one repeated tile.
@@ -643,9 +675,16 @@ def repo_card(t, r, dark, idx):
         lines = [lines[0], lines[1].rstrip(" ,.:;") + "…"]
     for i, line in enumerate(lines):
         body += f'<text x="30" y="{274 + i * 21}" class="s4" font-size="14.5" fill="{t["muted"]}">{esc(line)}</text>'
+    commits = r.get("myCommits", 0)
+    commit_svg = (
+        icon_commit(136, 308, t["muted"])
+        + f'<text x="156" y="320" class="s5" font-size="13" fill="{t["ink2"]}">{commits} commit{"s" if commits != 1 else ""}</text>'
+        if commits else ""
+    )
     body += (
         icon_star(30, 308, t["muted"]) + f'<text x="50" y="320" class="s5" font-size="13" fill="{t["ink2"]}">{r["stargazerCount"]}</text>'
         + icon_fork(82, 308, t["muted"]) + f'<text x="102" y="320" class="s5" font-size="13" fill="{t["ink2"]}">{r["forkCount"]}</text>'
+        + commit_svg
         + f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="26" fill="none" stroke="{t["edge"]}"/></g>'
     )
     return svg(w, h, f'{r["name"]}: {r.get("description") or ""}', body,
