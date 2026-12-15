@@ -12,6 +12,7 @@ import html
 import json
 import math
 import os
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -338,7 +339,7 @@ def project(t, p, dark):
 
 # ── repository cards (live data) ────────────────────────────────────────────
 # Ordered dynamically top-to-bottom by Krish's commit count (then latest push).
-AUTHOR_EMAILS = {"krish.mehta.0105@gmail.com", "krishmehtad2@gmail.com"}
+AUTHOR_EMAILS = {"krish.mehta.0105@gmail.com", "krishmehtad2@gmail.com", "126684611+krish-mehta-01@users.noreply.github.com"}
 MID_LAST = {"LeetCode", "krishmehta.xyz"}   # kept in mid-last instead of competing with project cards
 HIDDEN = {"Farm-Connect-", "Sleep-Wellness-App", "Rmk-innovate"}   # teammate copies / older versions
 # Private repos to show anyway: (repo, link visitors get, description[, display name]).
@@ -373,6 +374,8 @@ PUBLIC_DESCRIPTIONS = {
 }
 REPO_FIELDS = """name description url stargazerCount forkCount pushedAt owner { login }
   primaryLanguage { name }
+  defaultBranchRef { name target { oid } }
+  refs(refPrefix: "refs/heads/", first: 100) { nodes { name target { oid } } }
   languages(first: 5, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } }"""
 LANG_TINT = {
     "Python": (("#e3e9f7", "#eee8fb"), ("#1c2233", "#221e33")),
@@ -423,17 +426,28 @@ def fetch_past_years(token):
     return out
 
 
-def fetch_my_commits(token, owner, repo_name):
-    """Count Krish's commits on the default branch (matches login, name, or git emails)."""
-    url = f"https://api.github.com/repos/{owner}/{repo_name}/contributors?anon=1&per_page=100"
+def rest_json(token, url):
     req = urllib.request.Request(url, headers={
         "Authorization": f"bearer {token}",
         "Accept": "application/vnd.github+json",
         "User-Agent": "profile-readme-builder",
     })
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.load(resp)
+
+
+def is_commit_mine(c):
+    login = ((c.get("author") or {}).get("login") or "").lower()
+    ca = (c.get("commit") or {}).get("author") or {}
+    name = (ca.get("name") or "").strip().lower()
+    email = (ca.get("email") or "").strip().lower()
+    return login == LOGIN.lower() or name == "krish mehta" or email in AUTHOR_EMAILS
+
+
+def fetch_default_commits(token, owner, repo_name):
+    """Count Krish's commits on the default branch (matches login, name, or git emails)."""
     try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            rows = json.load(resp)
+        rows = rest_json(token, f"https://api.github.com/repos/{owner}/{repo_name}/contributors?anon=1&per_page=100")
     except Exception:
         return 0
     total = 0
@@ -444,6 +458,22 @@ def fetch_my_commits(token, owner, repo_name):
         if login == LOGIN.lower() or name == "krish mehta" or email in AUTHOR_EMAILS:
             total += int(c.get("contributions") or 0)
     return total
+
+
+def fetch_branch_extra_shas(token, owner, repo_name, def_branch, branch):
+    """Return unique commit SHAs authored by Krish on a non-default branch."""
+    d_enc = urllib.parse.quote(def_branch, safe="")
+    b_enc = urllib.parse.quote(branch, safe="")
+    try:
+        cmp = rest_json(token, f"https://api.github.com/repos/{owner}/{repo_name}/compare/{d_enc}...{b_enc}?per_page=250")
+        return {c["sha"] for c in (cmp.get("commits") or []) if is_commit_mine(c)}
+    except Exception:
+        # Orphan branch with no common ancestor against default_branch
+        try:
+            rows = rest_json(token, f"https://api.github.com/repos/{owner}/{repo_name}/commits?sha={b_enc}&author={LOGIN}&per_page=100")
+            return {c["sha"] for c in rows if is_commit_mine(c)}
+        except Exception:
+            return set()
 
 
 def fetch_repos():
@@ -480,18 +510,28 @@ def fetch_repos():
     for r in repos:
         if not r.get("description") and r["name"] in PUBLIC_DESCRIPTIONS:
             r["description"] = PUBLIC_DESCRIPTIONS[r["name"]]
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {
-            pool.submit(
-                fetch_my_commits,
-                token,
-                (r.get("owner") or {}).get("login") or LOGIN,
-                r.pop("repoSlug", r["name"]),
-            ): r
-            for r in repos
-        }
-        for fut, r in futures.items():
-            r["myCommits"] = fut.result()
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        base_futs = {}
+        branch_futs = []
+        extra_shas = [set() for _ in repos]
+        for idx, r in enumerate(repos):
+            owner = (r.get("owner") or {}).get("login") or LOGIN
+            slug = r.pop("repoSlug", r["name"])
+            def_ref = r.pop("defaultBranchRef", None) or {}
+            refs = (r.pop("refs", None) or {}).get("nodes") or []
+            def_branch = def_ref.get("name") or "main"
+            def_oid = (def_ref.get("target") or {}).get("oid")
+            base_futs[idx] = pool.submit(fetch_default_commits, token, owner, slug)
+            seen_tips = {def_oid}
+            for ref in refs:
+                tip = (ref.get("target") or {}).get("oid")
+                if ref["name"] != def_branch and tip not in seen_tips:
+                    seen_tips.add(tip)
+                    branch_futs.append((idx, pool.submit(fetch_branch_extra_shas, token, owner, slug, def_branch, ref["name"])))
+        for idx, fut in branch_futs:
+            extra_shas[idx] |= fut.result()
+        for idx, r in enumerate(repos):
+            r["myCommits"] = base_futs[idx].result() + len(extra_shas[idx])
     def sort_key(r):
         commits = r.get("myCommits", 0)
         tier = 1 if r["name"] in MID_LAST else (0 if commits >= 10 else 2)
