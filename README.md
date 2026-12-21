@@ -62,7 +62,7 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 <a href="https://github.com/krish-mehta-01/rmk-jr-hackathon-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-1-dark.svg"><img src="assets/r-1-light.svg" alt="rmk-jr-hackathon-2026: Dual-dashboard portal for RMK Junior Hackathon 2026 (72 teams, Team ID + mobile auth, universal QR check-in, TiDB, Excel exports)." width="49%"></picture></a>
 <br>
 <a href="https://connect-farmconnect.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-2-dark.svg"><img src="assets/r-2-light.svg" alt="FarmConnect: Two-sided farmer-to-buyer marketplace &amp; farm finance suite in 20 Indian languages with AI crop advisor (React, TypeScript, Supabase, Capacitor)." width="49%"></picture></a>
-<a href="https://github.com/RithikRaja28/PragatiMitra-Application"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-3-dark.svg"><img src="assets/r-3-light.svg" alt="PragatiMitra-Application: Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input &amp; PDF compilation." width="49%"></picture></a>
+<a href="https://rmk-innovate.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-3-dark.svg"><img src="assets/r-3-light.svg" alt="INNOVATE-Website: Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend." width="49%"></picture></a>
 <br>
 </p>
 
@@ -71,7 +71,7 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 <br>
 
 <p align="center">
-<a href="https://rmk-innovate.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-4-dark.svg"><img src="assets/r-4-light.svg" alt="INNOVATE-Website: Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend." width="49%"></picture></a>
+<a href="https://github.com/RithikRaja28/PragatiMitra-Application"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-4-dark.svg"><img src="assets/r-4-light.svg" alt="PragatiMitra-Application: Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input &amp; PDF compilation." width="49%"></picture></a>
 <a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-5-dark.svg"><img src="assets/r-5-light.svg" alt="KRISH: JARVIS-style desktop &amp; Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony." width="49%"></picture></a>
 <br>
 <a href="https://than-devta-dairy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-6-dark.svg"><img src="assets/r-6-light.svg" alt="than-devta-dairy: Than Devta Doodh Sabha: milk society app for the village secretary" width="49%"></picture></a>

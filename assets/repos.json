@@ -136,6 +136,43 @@
    "myCommits": 74
   },
   {
+   "name": "INNOVATE-Website",
+   "description": "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend.",
+   "url": "https://rmk-innovate.web.app",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-20T06:58:21Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 956267,
+      "node": {
+       "name": "JavaScript"
+      }
+     },
+     {
+      "size": 231329,
+      "node": {
+       "name": "CSS"
+      }
+     },
+     {
+      "size": 150833,
+      "node": {
+       "name": "HTML"
+      }
+     }
+    ]
+   },
+   "myCommits": 63
+  },
+  {
    "name": "PragatiMitra-Application",
    "description": "Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input & PDF compilation.",
    "url": "https://github.com/RithikRaja28/PragatiMitra-Application",
@@ -177,43 +214,6 @@
     ]
    },
    "myCommits": 49
-  },
-  {
-   "name": "INNOVATE-Website",
-   "description": "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend.",
-   "url": "https://rmk-innovate.web.app",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-12-16T05:49:05Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "JavaScript"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 956267,
-      "node": {
-       "name": "JavaScript"
-      }
-     },
-     {
-      "size": 231329,
-      "node": {
-       "name": "CSS"
-      }
-     },
-     {
-      "size": 150833,
-      "node": {
-       "name": "HTML"
-      }
-     }
-    ]
-   },
-   "myCommits": 47
   },
   {
    "name": "KRISH",
@@ -630,7 +630,7 @@
    "languages": {
     "edges": [
      {
-      "size": 9457,
+      "size": 10240,
       "node": {
        "name": "Java"
       }
@@ -657,7 +657,7 @@
    "url": "https://www.krishmehta.xyz",
    "stargazerCount": 0,
    "forkCount": 0,
-   "pushedAt": "2026-12-15T14:33:22Z",
+   "pushedAt": "2026-12-20T06:03:22Z",
    "owner": {
     "login": "krish-mehta-01"
    },
@@ -667,7 +667,7 @@
    "languages": {
     "edges": [
      {
-      "size": 251051,
+      "size": 253610,
       "node": {
        "name": "JavaScript"
       }
@@ -686,7 +686,7 @@
      }
     ]
    },
-   "myCommits": 54
+   "myCommits": 57
   },
   {
    "name": "Amdox-AI-Optimizer-Internship",
@@ -787,7 +787,7 @@
   }
  ],
  "calendar": {
-  "total": 1084,
+  "total": 1087,
   "days": [
    {
     "contributionCount": 0,
@@ -2246,8 +2246,12 @@
     "date": "2026-12-19"
    },
    {
-    "contributionCount": 4,
+    "contributionCount": 7,
     "date": "2026-12-20"
+   },
+   {
+    "contributionCount": 0,
+    "date": "2026-12-21"
    }
   ]
  },
