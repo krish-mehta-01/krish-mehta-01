@@ -347,7 +347,12 @@ def project(t, p, dark):
 # Ordered dynamically top-to-bottom by Krish's commit count (then latest push).
 AUTHOR_EMAILS = {"krish.mehta.0105@gmail.com", "krishmehtad2@gmail.com", "126684611+krish-mehta-01@users.noreply.github.com"}
 MID_LAST = {"LeetCode", "krishmehta.xyz"}   # kept in mid-last instead of competing with project cards
-HIDDEN = {"Farm-Connect-", "Sleep-Wellness-App", "Rmk-innovate"}   # teammate copies / older versions
+HIDDEN = {
+    "Farm-Connect-", "Sleep-Wellness-App", "Rmk-innovate", "than-devta-dairy",
+    "Cognifyz-Technologies-Internship", "KrishMehta-QSkill-AI-ML",
+    "Amdox-AI-Optimizer-Internship", "Fake-News-Detection-Verification-Tool",
+    "yolo26-convnextv2-swin-tea",
+}   # teammate copies / older / confidential / low-signal internship or dataset stubs
 # Private repos to show anyway: (repo, link visitors get, description[, display name]).
 # repo is "name" for my own repos or "owner/name" for a team repo hosted by someone else.
 PRIVATE_SHOWCASE = [
@@ -357,8 +362,6 @@ PRIVATE_SHOWCASE = [
      "Personal 3D portfolio & six-platform contact hub (React, Three.js, Express on Render, Telegram/WhatsApp/Discord relays, live LeetCode stats)."),
     ("KRISH", "https://www.krishmehta.xyz/#work",
      "JARVIS-style desktop & Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony."),
-    ("than-devta-dairy", "https://than-devta-dairy.vercel.app",
-     "Offline-first milk co-operative app & portal (React 19, IndexedDB, TiDB, AES-256-GCM encryption, Capacitor Android)."),
     ("INNOVATE-Website", "https://rmk-innovate.web.app",
      "Multi-portal RMK Innovate hackathon platform with dual-track judging, QR attendance, role isolation and TiDB Cloud backend."),
     ("mehta-racing-f1", "https://krishf1.web.app",
@@ -367,7 +370,7 @@ PRIVATE_SHOWCASE = [
      "TOP: Tactical Optimization during the time-Out Period. ML models and a decision engine that recommend a coach's next move at a strategic timeout."),
     ("Swasthya-Sathi", "https://www.krishmehta.xyz/#work",
      "Health management platform linking village sub-centres to district and state officials. 16 roles, offline sync, Gemini AI triage. Live on Zoho Catalyst."),
-    ("Dhanesh45/restora", "https://github.com/Dhanesh45/restora",
+    ("Dhanesh45/restora", "https://www.krishmehta.xyz/#work",
      "Sleep-improvement app: sleep tracking, bedtime stories, calming sounds and voice-cloned lullabies. I built its wellness module.",
      "Restora"),
 ]
@@ -1181,17 +1184,15 @@ def write_readme(repos, has_cal, has_lc, past_years=()):
         "- **[FarmConnect](https://connect-farmconnect.web.app)** — Live two-sided farmer-to-buyer marketplace & farm finance suite in **20 Indian languages** (`IndicTrans2`), Gemini Crop Doctor, field book, PostgreSQL transactions & Capacitor Android APK (`React`, `TypeScript`, `Express`, `Supabase`)." + NL +
         "- **RMK Hackathon & Innovate Suites** — Live multi-portal hackathon platforms ([`rmk-jr-hackathon-2026`](https://github.com/krish-mehta-01/rmk-jr-hackathon-2026) for 72 teams, [RMK Innovate](https://rmk-innovate.web.app)) with dual-track judging, QR gate check-in, jury allocation, role-isolated consoles & `TiDB Cloud` backends." + NL +
         "- **[K.R.I.S.H](https://www.krishmehta.xyz/#work)** — JARVIS-style desktop & Android voice assistant (`Python`, `Gemini 2.5 Live` native audio, `PyWebView`, `React`, `Capacitor`, `Sarvam AI` telephony, SQLite lifelong memory vault)." + NL +
-        "- **[Doodh Sabha (`Manoj`)](https://than-devta-dairy.vercel.app)** — Offline-first milk society app & web portal in co-operative use in Shimla (`React 19`, `IndexedDB`, `TiDB`, AES-256-GCM encryption, Milkfed DBT exports, `Capacitor`)." + NL +
-        "- **[MTutor](https://rhythm-rhyma.vercel.app)** — Voice-first talking computer tutor for Class 2–4 students (`Gemini Flash` + cached TTS, browser speech recognition, `TiDB`, `53` tests)." + NL +
         "- **[Swasthya Sathi](https://www.krishmehta.xyz/#work)** — 16-role village-to-state health management PWA on **Zoho Catalyst** with offline write queue & Gemini AI triage." + NL +
-        "- **[Restora](https://github.com/Dhanesh45/restora)** *(Team Flutter app)* — Sleep & wellness platform; built the wellness module (content library, guided exercises, routines & favourites) on `Flutter`, `Express` & `Supabase`.",
+        "- **[Restora](https://www.krishmehta.xyz/#work)** *(Team Flutter app)* — Sleep & wellness platform; built the wellness module (content library, guided exercises, routines & favourites) on `Flutter`, `Express` & `Supabase`.",
         "### Internships & Experience" + NL +
         "- **RMKEC – AICTE IDEA Lab *(Full-Stack Developer Intern · with K.K.R. Metal Components · Jul 2026)*:** Built core workflows for **[PragatiMitra](https://github.com/RithikRaja28/PragatiMitra-Application)** (Ministry of Ayush annual report portal, **49 commits**): migrated uploads and reports from AWS S3 to local storage with short-lived JWT links, added English/Hindi manual input, fixed PDF compilation & wrote E2E API tests (`React`, `Node.js`, `PostgreSQL`)." + NL +
         "- **More internships:** **QSkill** *(AI/ML, Jun 2026 — 97.95% spam detector & FastAPI)* · **Infosys Springboard** *(Python, Dec 2025 – Feb 2026 — TruthGuard Flask app & Gemini TruthBot)* · **Amdox Technologies** *(Data Science, Jan 2026 — speech emotion optimization)* · **Cognifyz Technologies** *(Data Analysis, Jun 2025)*.",
         "### Research & Applied ML" + NL +
         "- **IEEE Conference (Published):** *\"Iterative Run Reversal Sort (IRRIS): a formal specification, complexity analysis and empirical evaluation\"* — [IEEE Xplore (11759182)](https://ieeexplore.ieee.org/document/11759182) · [IEEE Author Profile](https://ieeexplore.ieee.org/author/37089131823) (with M. Kanniga Parameshwari, Yukesh J, Pravin P, Krishanth G & Sudhir R)." + NL +
         "- **Springer Journal (Under revision):** Tea leaf disease classification via YOLOv26m lesion cropping + ConvNeXtV2–Swin Transformer ensemble (**97.75% accuracy**) and real-time YOLOv26m detection (**98.8% accuracy**) — [open datasets](https://github.com/krish-mehta-01/yolo26-convnextv2-swin-tea)." + NL +
-        "- **Dental ML (`DentaMetric AI`):** Periodontal radiograph landmarking (CEJ, bone crest, root apex) & bone-loss estimation with partner dentists using `YOLO26m-seg` + `ResNet-34 U-Net` and an active-learning clinical review app." + NL +
+        "- **Dental ML (`DentaMetric AI`):** Periodontal radiograph landmarking (CEJ, bone crest, root apex) & bone-loss estimation using `YOLO26m-seg` + `ResNet-34 U-Net`." + NL +
         "- **[TOP — IPL T20 AI Coach](https://www.krishmehta.xyz/#work):** 28 ML models trained on 1,212 T20 matches (~288k deliveries) for tactical timeout decisions, evaluated across 7,499 over breaks (*BOLT*).",
         "### Systems, Quant & Capstone" + NL +
         "- **[Mini NSE](https://github.com/krish-mehta-01/mini-nse)** — C++20 engine reproducing NSE's pre-open call auction and 9:15 order book; matches NSE's opening price on **327 of 329** real checks, **0 mismatches** vs Python across 20,000 random mornings, **176 ns p50** new-order latency ([live morning viewer →](https://krish-mehta-01.github.io/mini-nse/))." + NL +

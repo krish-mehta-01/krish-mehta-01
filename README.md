@@ -9,10 +9,8 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 - **[FarmConnect](https://connect-farmconnect.web.app)** — Live two-sided farmer-to-buyer marketplace & farm finance suite in **20 Indian languages** (`IndicTrans2`), Gemini Crop Doctor, field book, PostgreSQL transactions & Capacitor Android APK (`React`, `TypeScript`, `Express`, `Supabase`).
 - **RMK Hackathon & Innovate Suites** — Live multi-portal hackathon platforms ([`rmk-jr-hackathon-2026`](https://github.com/krish-mehta-01/rmk-jr-hackathon-2026) for 72 teams, [RMK Innovate](https://rmk-innovate.web.app)) with dual-track judging, QR gate check-in, jury allocation, role-isolated consoles & `TiDB Cloud` backends.
 - **[K.R.I.S.H](https://www.krishmehta.xyz/#work)** — JARVIS-style desktop & Android voice assistant (`Python`, `Gemini 2.5 Live` native audio, `PyWebView`, `React`, `Capacitor`, `Sarvam AI` telephony, SQLite lifelong memory vault).
-- **[Doodh Sabha (`Manoj`)](https://than-devta-dairy.vercel.app)** — Offline-first milk society app & web portal in co-operative use in Shimla (`React 19`, `IndexedDB`, `TiDB`, AES-256-GCM encryption, Milkfed DBT exports, `Capacitor`).
-- **[MTutor](https://rhythm-rhyma.vercel.app)** — Voice-first talking computer tutor for Class 2–4 students (`Gemini Flash` + cached TTS, browser speech recognition, `TiDB`, `53` tests).
 - **[Swasthya Sathi](https://www.krishmehta.xyz/#work)** — 16-role village-to-state health management PWA on **Zoho Catalyst** with offline write queue & Gemini AI triage.
-- **[Restora](https://github.com/Dhanesh45/restora)** *(Team Flutter app)* — Sleep & wellness platform; built the wellness module (content library, guided exercises, routines & favourites) on `Flutter`, `Express` & `Supabase`.
+- **[Restora](https://www.krishmehta.xyz/#work)** *(Team Flutter app)* — Sleep & wellness platform; built the wellness module (content library, guided exercises, routines & favourites) on `Flutter`, `Express` & `Supabase`.
 
 ### Internships & Experience
 - **RMKEC – AICTE IDEA Lab *(Full-Stack Developer Intern · with K.K.R. Metal Components · Jul 2026)*:** Built core workflows for **[PragatiMitra](https://github.com/RithikRaja28/PragatiMitra-Application)** (Ministry of Ayush annual report portal, **49 commits**): migrated uploads and reports from AWS S3 to local storage with short-lived JWT links, added English/Hindi manual input, fixed PDF compilation & wrote E2E API tests (`React`, `Node.js`, `PostgreSQL`).
@@ -21,7 +19,7 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 ### Research & Applied ML
 - **IEEE Conference (Published):** *"Iterative Run Reversal Sort (IRRIS): a formal specification, complexity analysis and empirical evaluation"* — [IEEE Xplore (11759182)](https://ieeexplore.ieee.org/document/11759182) · [IEEE Author Profile](https://ieeexplore.ieee.org/author/37089131823) (with M. Kanniga Parameshwari, Yukesh J, Pravin P, Krishanth G & Sudhir R).
 - **Springer Journal (Under revision):** Tea leaf disease classification via YOLOv26m lesion cropping + ConvNeXtV2–Swin Transformer ensemble (**97.75% accuracy**) and real-time YOLOv26m detection (**98.8% accuracy**) — [open datasets](https://github.com/krish-mehta-01/yolo26-convnextv2-swin-tea).
-- **Dental ML (`DentaMetric AI`):** Periodontal radiograph landmarking (CEJ, bone crest, root apex) & bone-loss estimation with partner dentists using `YOLO26m-seg` + `ResNet-34 U-Net` and an active-learning clinical review app.
+- **Dental ML (`DentaMetric AI`):** Periodontal radiograph landmarking (CEJ, bone crest, root apex) & bone-loss estimation using `YOLO26m-seg` + `ResNet-34 U-Net`.
 - **[TOP — IPL T20 AI Coach](https://www.krishmehta.xyz/#work):** 28 ML models trained on 1,212 T20 matches (~288k deliveries) for tactical timeout decisions, evaluated across 7,499 over breaks (*BOLT*).
 
 ### Systems, Quant & Capstone
@@ -69,33 +67,24 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 </p>
 
 <details>
-<summary><b>Show all 20 repositories</b></summary>
+<summary><b>Show all 14 repositories</b></summary>
 <br>
 
 <p align="center">
-<a href="https://github.com/Dhanesh45/restora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-4-dark.svg"><img src="assets/r-4-light.svg" alt="Restora: Sleep-improvement app: sleep tracking, bedtime stories, calming sounds and voice-cloned lullabies. I built its wellness module." width="49%"></picture></a>
+<a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-4-dark.svg"><img src="assets/r-4-light.svg" alt="Restora: Sleep-improvement app: sleep tracking, bedtime stories, calming sounds and voice-cloned lullabies. I built its wellness module." width="49%"></picture></a>
 <a href="https://github.com/RithikRaja28/PragatiMitra-Application"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-5-dark.svg"><img src="assets/r-5-light.svg" alt="PragatiMitra-Application: Ministry of Ayush report workflow portal: JWT-signed local storage replacing S3, bilingual English/Hindi input &amp; PDF compilation." width="49%"></picture></a>
 <br>
 <a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-6-dark.svg"><img src="assets/r-6-light.svg" alt="KRISH: JARVIS-style desktop &amp; Android voice assistant powered by Gemini 2.5 Live native audio, PyWebView, Capacitor and Sarvam AI telephony." width="49%"></picture></a>
-<a href="https://than-devta-dairy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-7-dark.svg"><img src="assets/r-7-light.svg" alt="than-devta-dairy: Than Devta Doodh Sabha: milk society app for the village secretary" width="49%"></picture></a>
+<a href="https://github.com/krish-mehta-01/mini-nse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-7-dark.svg"><img src="assets/r-7-light.svg" alt="mini-nse: C++ engine that simulates NSE&#x27;s trading morning: pre-open call auction (Sept 2026 rules) + continuous order book, checked against real NSE data" width="49%"></picture></a>
 <br>
-<a href="https://github.com/krish-mehta-01/mini-nse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-8-dark.svg"><img src="assets/r-8-light.svg" alt="mini-nse: C++ engine that simulates NSE&#x27;s trading morning: pre-open call auction (Sept 2026 rules) + continuous order book, checked against real NSE data" width="49%"></picture></a>
-<a href="https://github.com/krish-mehta-01/SIMGuard-Capstone-II"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-9-dark.svg"><img src="assets/r-9-light.svg" alt="SIMGuard-Capstone-II: Blockchain-secured SIM-swap fraud detection with XGBoost (0.948 ROC-AUC), TreeSHAP explainability, Solidity audit log &amp; React demo." width="49%"></picture></a>
+<a href="https://github.com/krish-mehta-01/SIMGuard-Capstone-II"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-8-dark.svg"><img src="assets/r-8-light.svg" alt="SIMGuard-Capstone-II: Blockchain-secured SIM-swap fraud detection with XGBoost (0.948 ROC-AUC), TreeSHAP explainability, Solidity audit log &amp; React demo." width="49%"></picture></a>
+<a href="https://krishf1.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-9-dark.svg"><img src="assets/r-9-light.svg" alt="mehta-racing-f1: F1 career &amp; pit-wall race simulator (FastAPI, React, WebSockets) with calibrated lap-time, pit-loss, tyre &amp; overtaking models." width="49%"></picture></a>
 <br>
-<a href="https://krishf1.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-10-dark.svg"><img src="assets/r-10-light.svg" alt="mehta-racing-f1: F1 career &amp; pit-wall race simulator (FastAPI, React, WebSockets) with calibrated lap-time, pit-loss, tyre &amp; overtaking models." width="49%"></picture></a>
-<a href="https://github.com/krish-mehta-01/Fake-News-Detection-Verification-Tool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-11-dark.svg"><img src="assets/r-11-light.svg" alt="Fake-News-Detection-Verification-Tool: TruthGuard: AI fake-news detection with NLP credibility scoring and TruthBot, a Gemini-powered chatbot (Infosys Springboard internship)." width="49%"></picture></a>
+<a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-10-dark.svg"><img src="assets/r-10-light.svg" alt="Swasthya-Sathi: Health management platform linking village sub-centres to district and state officials. 16 roles, offline sync, Gemini AI triage. Live on Zoho Catalyst." width="49%"></picture></a>
+<a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-11-dark.svg"><img src="assets/r-11-light.svg" alt="TOP: TOP — Tactical Optimization during the time-Out Period: ML models + a decision engine that recommend one tactical action for cricket coaches from the live match state." width="49%"></picture></a>
 <br>
-<a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-12-dark.svg"><img src="assets/r-12-light.svg" alt="Swasthya-Sathi: Health management platform linking village sub-centres to district and state officials. 16 roles, offline sync, Gemini AI triage. Live on Zoho Catalyst." width="49%"></picture></a>
-<a href="https://www.krishmehta.xyz/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-13-dark.svg"><img src="assets/r-13-light.svg" alt="TOP: TOP — Tactical Optimization during the time-Out Period: ML models + a decision engine that recommend one tactical action for cricket coaches from the live match state." width="49%"></picture></a>
-<br>
-<a href="https://github.com/krish-mehta-01/LeetCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-14-dark.svg"><img src="assets/r-14-light.svg" alt="LeetCode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)" width="49%"></picture></a>
-<a href="https://www.krishmehta.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-15-dark.svg"><img src="assets/r-15-light.svg" alt="krishmehta.xyz: Personal site + on-site contact hub (React/Three.js frontend, Express backend)" width="49%"></picture></a>
-<br>
-<a href="https://github.com/krish-mehta-01/Amdox-AI-Optimizer-Internship"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-16-dark.svg"><img src="assets/r-16-light.svg" alt="Amdox-AI-Optimizer-Internship: AI task optimizer that reads emotion from text, face and speech, recommends tasks and flags burnout to HR (Amdox internship)." width="49%"></picture></a>
-<a href="https://github.com/krish-mehta-01/yolo26-convnextv2-swin-tea"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-17-dark.svg"><img src="assets/r-17-light.svg" alt="yolo26-convnextv2-swin-tea: Tea leaf disease datasets: YOLO26m lesion annotations and lesion crops (derived from the tea sickness dataset, CC BY-SA 4.0)" width="49%"></picture></a>
-<br>
-<a href="https://github.com/krish-mehta-01/Cognifyz-Technologies-Internship"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-18-dark.svg"><img src="assets/r-18-light.svg" alt="Cognifyz-Technologies-Internship: Restaurant dataset analysis: cleaning, EDA and visualization of ratings, cuisines and pricing (Cognifyz internship)." width="49%"></picture></a>
-<a href="https://github.com/krish-mehta-01/KrishMehta-QSkill-AI-ML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-19-dark.svg"><img src="assets/r-19-light.svg" alt="KrishMehta-QSkill-AI-ML: End-to-end ML pipelines: TF-IDF + Naive Bayes spam detector served via FastAPI, and a house price regression model (QSkill internship)." width="49%"></picture></a>
+<a href="https://github.com/krish-mehta-01/LeetCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-12-dark.svg"><img src="assets/r-12-light.svg" alt="LeetCode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)" width="49%"></picture></a>
+<a href="https://www.krishmehta.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-13-dark.svg"><img src="assets/r-13-light.svg" alt="krishmehta.xyz: Personal site + on-site contact hub (React/Three.js frontend, Express backend)" width="49%"></picture></a>
 <br>
 </p>
 </details>

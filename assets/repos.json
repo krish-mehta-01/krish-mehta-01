@@ -175,7 +175,7 @@
   {
    "name": "Restora",
    "description": "Sleep-improvement app: sleep tracking, bedtime stories, calming sounds and voice-cloned lullabies. I built its wellness module.",
-   "url": "https://github.com/Dhanesh45/restora",
+   "url": "https://www.krishmehta.xyz/#work",
    "stargazerCount": 0,
    "forkCount": 0,
    "pushedAt": "2026-10-10T04:24:19Z",
@@ -312,43 +312,6 @@
     ]
    },
    "myCommits": 38
-  },
-  {
-   "name": "than-devta-dairy",
-   "description": "Than Devta Doodh Sabha: milk society app for the village secretary",
-   "url": "https://than-devta-dairy.vercel.app",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-10-24T14:29:13Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "TypeScript"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 357635,
-      "node": {
-       "name": "TypeScript"
-      }
-     },
-     {
-      "size": 36817,
-      "node": {
-       "name": "CSS"
-      }
-     },
-     {
-      "size": 432,
-      "node": {
-       "name": "HTML"
-      }
-     }
-    ]
-   },
-   "myCommits": 27
   },
   {
    "name": "mini-nse",
@@ -496,37 +459,6 @@
     ]
    },
    "myCommits": 16
-  },
-  {
-   "name": "Fake-News-Detection-Verification-Tool",
-   "description": "TruthGuard: AI fake-news detection with NLP credibility scoring and TruthBot, a Gemini-powered chatbot (Infosys Springboard internship).",
-   "url": "https://github.com/krish-mehta-01/Fake-News-Detection-Verification-Tool",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-10-05T06:59:46Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "HTML"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 1666743,
-      "node": {
-       "name": "HTML"
-      }
-     },
-     {
-      "size": 265869,
-      "node": {
-       "name": "Python"
-      }
-     }
-    ]
-   },
-   "myCommits": 14
   },
   {
    "name": "Swasthya-Sathi",
@@ -687,103 +619,6 @@
     ]
    },
    "myCommits": 57
-  },
-  {
-   "name": "Amdox-AI-Optimizer-Internship",
-   "description": "AI task optimizer that reads emotion from text, face and speech, recommends tasks and flags burnout to HR (Amdox internship).",
-   "url": "https://github.com/krish-mehta-01/Amdox-AI-Optimizer-Internship",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-10-05T07:01:29Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "Python"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 6472,
-      "node": {
-       "name": "Python"
-      }
-     }
-    ]
-   },
-   "myCommits": 5
-  },
-  {
-   "name": "yolo26-convnextv2-swin-tea",
-   "description": "Tea leaf disease datasets: YOLO26m lesion annotations and lesion crops (derived from the tea sickness dataset, CC BY-SA 4.0)",
-   "url": "https://github.com/krish-mehta-01/yolo26-convnextv2-swin-tea",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-10-06T06:14:51Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": null,
-   "languages": {
-    "edges": []
-   },
-   "myCommits": 2
-  },
-  {
-   "name": "Cognifyz-Technologies-Internship",
-   "description": "Restaurant dataset analysis: cleaning, EDA and visualization of ratings, cuisines and pricing (Cognifyz internship).",
-   "url": "https://github.com/krish-mehta-01/Cognifyz-Technologies-Internship",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-10-05T07:05:41Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "Jupyter Notebook"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 247528,
-      "node": {
-       "name": "Jupyter Notebook"
-      }
-     }
-    ]
-   },
-   "myCommits": 2
-  },
-  {
-   "name": "KrishMehta-QSkill-AI-ML",
-   "description": "End-to-end ML pipelines: TF-IDF + Naive Bayes spam detector served via FastAPI, and a house price regression model (QSkill internship).",
-   "url": "https://github.com/krish-mehta-01/KrishMehta-QSkill-AI-ML",
-   "stargazerCount": 0,
-   "forkCount": 0,
-   "pushedAt": "2026-10-05T06:47:16Z",
-   "owner": {
-    "login": "krish-mehta-01"
-   },
-   "primaryLanguage": {
-    "name": "Jupyter Notebook"
-   },
-   "languages": {
-    "edges": [
-     {
-      "size": 26930,
-      "node": {
-       "name": "Jupyter Notebook"
-      }
-     },
-     {
-      "size": 1508,
-      "node": {
-       "name": "Python"
-      }
-     }
-    ]
-   },
-   "myCommits": 2
   }
  ],
  "calendar": {
