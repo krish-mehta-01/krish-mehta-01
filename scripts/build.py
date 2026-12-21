@@ -195,7 +195,7 @@ def hero(t):
     )
     body += (
         f'<text x="72" y="92" class="m" font-size="15" letter-spacing="2" fill="{t["muted"]}">'
-        "SHIMLA → CHENNAI · B.TECH (HONS) IT · RMKEC</text>"
+        "B.TECH (HONS) IT · RMKEC, CHENNAI</text>"
         f'<text x="66" y="186" class="d7" font-size="92" letter-spacing="-3" fill="{t["ink"]}">Krish Mehta</text>'
         f'<text x="72" y="242" class="s5" font-size="30" letter-spacing="-0.5" fill="{t["ink2"]}">'
         f'I build technology for <tspan class="i" font-size="35" fill="{t["accent"]}" letter-spacing="0">'
@@ -207,6 +207,12 @@ def hero(t):
         '<animate attributeName="opacity" values="0.45;0;0.45" dur="2.4s" repeatCount="indefinite"/></circle>'
         '<circle cx="94" cy="289" r="5" fill="#1fae5b"/>'
         f'<text x="110" y="294" class="m" font-size="13.5" fill="{t["ink2"]}">Open to quant, AI/ML &amp; research internships</text>'
+        # hometown tag beside the status pill (clearer than "SHIMLA -> CHENNAI")
+        f'<g transform="translate(514 289.5) scale(0.72)">'
+        f'<path d="M0 10s-7.5-6.6-7.5-12.2a7.5 7.5 0 0 1 15 0C7.5 3.4 0 10 0 10z" fill="none" stroke="{t["accent"]}" stroke-width="2.1"/>'
+        f'<circle cx="0" cy="-2.3" r="2.6" fill="none" stroke="{t["accent"]}" stroke-width="2"/>'
+        "</g>"
+        f'<text x="528" y="294" class="m" font-size="13.5" fill="{t["muted"]}">From Shimla</text>'
     )
     body += frame(t, w, h)
     return svg(w, h, "Krish Mehta — I build technology for the people it usually forgets.", body,
