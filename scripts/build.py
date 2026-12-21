@@ -482,11 +482,29 @@ def fetch_branch_extra_shas(token, owner, repo_name, def_branch, branch):
             return set()
 
 
+def sort_repos(repos):
+    def sort_key(r):
+        commits = r.get("myCommits", 0)
+        tier = 1 if r["name"] in MID_LAST else (0 if commits >= 10 else 2)
+        return (-tier, commits, r.get("pushedAt", ""))
+    ordered = sorted(repos, key=sort_key, reverse=True)
+    names = [r["name"] for r in ordered]
+    if "Restora" in names and "PragatiMitra-Application" in names:
+        ri, pi = names.index("Restora"), names.index("PragatiMitra-Application")
+        if ri > pi:
+            ordered.insert(pi, ordered.pop(ri))
+    return ordered
+
+
 def fetch_repos():
     """All public, non-fork repos (minus this profile repo) plus the contribution calendar."""
     token = os.environ.get("GH_TOKEN")
     if not token:
-        return json.loads(CACHE.read_text()) if CACHE.exists() else None
+        if not CACHE.exists():
+            return None
+        cached = json.loads(CACHE.read_text())
+        cached["repos"] = sort_repos(cached.get("repos", []))
+        return cached
     # one aliased top-level lookup per private repo we still want to show (p0, p1, ...)
     def lookup(i, repo):
         owner, name = repo.split("/", 1) if "/" in repo else (LOGIN, repo)
@@ -538,11 +556,7 @@ def fetch_repos():
             extra_shas[idx] |= fut.result()
         for idx, r in enumerate(repos):
             r["myCommits"] = base_futs[idx].result() + len(extra_shas[idx])
-    def sort_key(r):
-        commits = r.get("myCommits", 0)
-        tier = 1 if r["name"] in MID_LAST else (0 if commits >= 10 else 2)
-        return (-tier, commits, r.get("pushedAt", ""))
-    repos.sort(key=sort_key, reverse=True)
+    repos = sort_repos(repos)
     cal = user["contributionsCollection"]["contributionCalendar"]
     data = {"repos": repos, "calendar": flatten(cal), "years": fetch_past_years(token) if SHOW_PAST_YEARS else []}
     CACHE.write_text(json.dumps(data, indent=1))   # fallback for runs where the API fails
