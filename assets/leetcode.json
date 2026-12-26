@@ -19,14 +19,14 @@
  ],
  "matchedUser": {
   "profile": {
-   "ranking": 2326353
+   "ranking": 2304397
   },
   "submitStats": {
    "acSubmissionNum": [
     {
      "difficulty": "All",
-     "count": 69,
-     "submissions": 199
+     "count": 70,
+     "submissions": 201
     },
     {
      "difficulty": "Easy",
@@ -35,8 +35,8 @@
     },
     {
      "difficulty": "Medium",
-     "count": 21,
-     "submissions": 58
+     "count": 22,
+     "submissions": 60
     },
     {
      "difficulty": "Hard",
@@ -47,8 +47,8 @@
    "totalSubmissionNum": [
     {
      "difficulty": "All",
-     "count": 71,
-     "submissions": 238
+     "count": 72,
+     "submissions": 240
     },
     {
      "difficulty": "Easy",
@@ -57,8 +57,8 @@
     },
     {
      "difficulty": "Medium",
-     "count": 22,
-     "submissions": 69
+     "count": 23,
+     "submissions": 71
     },
     {
      "difficulty": "Hard",
@@ -70,16 +70,16 @@
  },
  "recentAcSubmissionList": [
   {
+   "title": "Minimum Average Difference",
+   "timestamp": "1798210446"
+  },
+  {
    "title": "Count Prefixes of a Given String",
    "timestamp": "1798122775"
   },
   {
    "title": "Calculate Digit Sum of a String",
    "timestamp": "1798035807"
-  },
-  {
-   "title": "Find Closest Number to Zero",
-   "timestamp": "1797932999"
   }
  ]
 }
