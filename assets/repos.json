@@ -552,7 +552,7 @@
    "url": "https://github.com/krish-mehta-01/LeetCode",
    "stargazerCount": 0,
    "forkCount": 0,
-   "pushedAt": "2026-12-27T15:32:21Z",
+   "pushedAt": "2026-12-29T06:48:40Z",
    "owner": {
     "login": "krish-mehta-01"
    },
@@ -562,7 +562,7 @@
    "languages": {
     "edges": [
      {
-      "size": 13825,
+      "size": 13766,
       "node": {
        "name": "Java"
       }
@@ -581,7 +581,7 @@
      }
     ]
    },
-   "myCommits": 202
+   "myCommits": 216
   },
   {
    "name": "krishmehta.xyz",
@@ -619,10 +619,35 @@
     ]
    },
    "myCommits": 58
+  },
+  {
+   "name": "neetcode-submissions",
+   "description": "My NeetCode.io problem submissions",
+   "url": "https://github.com/krish-mehta-01/neetcode-submissions",
+   "stargazerCount": 0,
+   "forkCount": 0,
+   "pushedAt": "2026-12-29T06:51:42Z",
+   "owner": {
+    "login": "krish-mehta-01"
+   },
+   "primaryLanguage": {
+    "name": "Java"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 2023,
+      "node": {
+       "name": "Java"
+      }
+     }
+    ]
+   },
+   "myCommits": 8
   }
  ],
  "calendar": {
-  "total": 1150,
+  "total": 1173,
   "days": [
    {
     "contributionCount": 0,
@@ -2085,8 +2110,12 @@
     "date": "2026-12-27"
    },
    {
-    "contributionCount": 0,
+    "contributionCount": 16,
     "date": "2026-12-28"
+   },
+   {
+    "contributionCount": 7,
+    "date": "2026-12-29"
    }
   ]
  },

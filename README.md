@@ -67,7 +67,7 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 </p>
 
 <details>
-<summary><b>Show all 14 repositories</b></summary>
+<summary><b>Show all 15 repositories</b></summary>
 <br>
 
 <p align="center">
@@ -86,5 +86,6 @@ My browser has more open tabs than my brain has excuses, I learn whatever the pr
 <a href="https://github.com/krish-mehta-01/LeetCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-12-dark.svg"><img src="assets/r-12-light.svg" alt="LeetCode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)" width="49%"></picture></a>
 <a href="https://www.krishmehta.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-13-dark.svg"><img src="assets/r-13-light.svg" alt="krishmehta.xyz: Personal site + on-site contact hub (React/Three.js frontend, Express backend)" width="49%"></picture></a>
 <br>
+<a href="https://github.com/krish-mehta-01/neetcode-submissions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/r-14-dark.svg"><img src="assets/r-14-light.svg" alt="neetcode-submissions: My NeetCode.io problem submissions" width="49%"></picture></a>
 </p>
 </details>
